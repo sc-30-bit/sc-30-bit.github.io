@@ -40,6 +40,46 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+.news-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5em;
+        margin: 0;
+        padding-left: 1em;
+        border-left: 4px solid mix(white, $gray, 70%);
+        text-wrap: balance;
+    }
+
+    li + li {
+        margin-top: 0.75em;
+    }
+
+    time {
+        margin-right: 0.2em;
+        font-variant-numeric: tabular-nums;
+        font-weight: bold;
+    }
+
+    a, strong {
+        white-space: nowrap;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+
+        &:hover, &:focus {
+            color: $link-color;
+            text-decoration: underline;
+        }
+    }
+}
+
 .paper-box {
     display: flex;
     align-items: center;

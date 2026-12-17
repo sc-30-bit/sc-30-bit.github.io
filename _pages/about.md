@@ -16,6 +16,19 @@ I am Yifei Qu, an incoming Ph.D. student in a joint program between [Harbin Inst
 
 My research interests lie in low-level vision and embodied AI.
 
+# News
+
+<ol class="news-list">
+  <li>
+    <span aria-hidden="true">&#x1F389;</span>
+    <span><time datetime="2026-12">[2026.12]</time> Our paper <a href="https://arxiv.org/pdf/2608.12127">SCOPE-Router</a> has been accepted to <strong>ICLR 2027</strong>!</span>
+  </li>
+  <li>
+    <span aria-hidden="true">&#x1F389;</span>
+    <span><time datetime="2026-10">[2026.10]</time> Our paper <a href="https://arxiv.org/abs/2606.25732">PGL-Net</a> has been accepted to <strong>WACV 2027</strong>!</span>
+  </li>
+</ol>
+
 # Publications
 
 &quot;*&quot; means authors contribute equally. &quot;#&quot; means corresponding author.
