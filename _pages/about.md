@@ -35,14 +35,12 @@ My research interests lie in low-level vision and embodied AI.
 </div>
 </div>
 
-**2026**
-
 <div class='paper-box'><div class='paper-box-image paper-box-image-contain'><img src='collections/2026_SCOPE_Router/overview.png' alt="SCOPE-Router" width="100%"></div>
 <div class='paper-box-text' markdown="1">
 
 **SCOPE-Router: Cost-Aware Open-Set VLM Routing for Execution-Oriented Tasks**
 
-*arXiv, 2026*
+*International Conference on Learning Representations (**ICLR**), 2027*
 
 Tao Yu\*, **Yifei Qu\***, Zhiqing Cui\*, Pengfei Zhou\#, Zhongtian Luo, Yujia Yang, Shenghua Chai, Haopeng Jin, Zhenghao Zhang, Xinming Wang, Hongzhu Yi\#, Wangbo Zhao, Zhenglin Wan, Yan Huang\#, Yeshani, Jinwen Luo, Yang You
 
