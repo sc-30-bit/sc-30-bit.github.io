@@ -41,11 +41,7 @@
 @import "print";
 
 .news-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-
-    li {
+    p {
         display: flex;
         align-items: baseline;
         gap: 0.5em;
@@ -55,14 +51,13 @@
         text-wrap: balance;
     }
 
-    li + li {
+    p + p {
         margin-top: 0.75em;
     }
 
     time {
         margin-right: 0.2em;
         font-variant-numeric: tabular-nums;
-        font-weight: bold;
     }
 
     a, strong {
